@@ -1,0 +1,8 @@
+# Ignore everything
+*
+
+# Allow txt files
+!*.txt
+
+# Allow gitignore itself
+!.gitignore
